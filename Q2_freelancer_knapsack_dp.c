@@ -21,10 +21,11 @@ int main()
     for (int i = 0; i < N; i++)
         scanf("%d", &hours[i]);
 
-    // kinda a greedy approach
+    // 0/1 Knapsack Dynamic Programming approach
 
     // initialize
-    memset(dp, 0, sizeof(dp));
+    // memset(dp, 0, sizeof(dp));
+    // why? cuz any variable or array declared globally (outside of main) is automatically initialized to 0.
 
     for (int i = 0; i < N; i++)
     {
